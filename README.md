@@ -9,6 +9,14 @@ NyaPic 是一个本地优先的 Android 图片/视频管理与网络浏览应用
 
 [English README](README.en.md)
 
+## 界面预览
+
+<p align="center">
+  <img src="promo/1.png" alt="全局媒体视图" width="30%" />
+  <img src="promo/2.png" alt="相册与标签" width="30%" />
+  <img src="promo/3.png" alt="网络图片查看" width="30%" />
+</p>
+
 ## 特色功能
 
 ### 本地媒体管理
@@ -55,6 +63,7 @@ NyaPic-v1.0.0/
 │  └─ bing_cn.js
 ├─ docs/
 │  └─ PLUGIN_GUIDE.md         插件开发文档
+├─ promo/                     宣传图（界面预览）
 ├─ source/                    完整源代码（Android 工程 + Rust workspace + 构建脚本）
 ├─ README.md                  简体中文说明
 ├─ README.en.md               英文说明

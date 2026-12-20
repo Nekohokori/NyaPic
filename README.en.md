@@ -9,6 +9,14 @@ NyaPic is a local-first Android photo/video management and web browsing app. Loc
 
 [简体中文说明](README.md)
 
+## Screenshots
+
+<p align="center">
+  <img src="promo/1.png" alt="Global media view" width="30%" />
+  <img src="promo/2.png" alt="Albums and tags" width="30%" />
+  <img src="promo/3.png" alt="Web image viewer" width="30%" />
+</p>
+
 ## Feature Highlights
 
 ### Local Media Management
@@ -55,6 +63,7 @@ NyaPic-v1.0.0/
 │  └─ bing_cn.js
 ├─ docs/
 │  └─ PLUGIN_GUIDE.md         Plugin development guide
+├─ promo/                     Promotional screenshots
 ├─ source/                    Full source code (Android project + Rust workspace + scripts)
 ├─ README.md                  Simplified Chinese README
 ├─ README.en.md               English README
