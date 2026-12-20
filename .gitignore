@@ -1,0 +1,21 @@
+# 构建环境与缓存
+.buildenv/
+.idea/
+*.iml
+.DS_Store
+*.log
+
+# 本地配置与签名密钥
+source/local.properties
+*.jks
+
+# 构建产物与生成目录
+source/.gradle/
+source/.kotlin/
+source/**/build/
+source/app/release/
+source/rust/target/
+source/rust/jniLibs/
+source/captures/
+source/.externalNativeBuild/
+source/.cxx/

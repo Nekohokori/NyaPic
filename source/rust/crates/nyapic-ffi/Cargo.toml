@@ -1,0 +1,19 @@
+[package]
+name = "nyapic-ffi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "nyapic_ffi"
+crate-type = ["cdylib"]
+
+[dependencies]
+nyapic-core = { path = "../nyapic-core" }
+nyapic-db = { path = "../nyapic-db" }
+nyapic-scan = { path = "../nyapic-scan" }
+nyapic-thumb = { path = "../nyapic-thumb" }
+jni.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+log.workspace = true

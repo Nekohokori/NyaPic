@@ -1,0 +1,14 @@
+.gradle/
+build/
+**/build/
+local.properties
+release-keystore*.jks
+.idea/
+*.iml
+.DS_Store
+rust/target/
+rust/jniLibs/
+app/release/
+captures/
+.externalNativeBuild/
+.cxx/
