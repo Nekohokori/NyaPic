@@ -2,6 +2,8 @@
 
 NyaPic is a local-first Android photo/video management and web browsing app. Local media indexing and thumbnails are implemented in Rust, while the UI is built with Kotlin and Jetpack Compose. Web search, gallery parsing, and video resolution are driven by independently installable JavaScript plugins (Rhino engine).
 
+**Supported languages: English, Simplified Chinese**
+
 > [!WARNING]
 > This release is still in an early testing stage. **It is not recommended to use NyaPic as your primary gallery/media management app yet.** Features may contain undiscovered bugs, and the plugin execution sandbox is not yet hardened. Back up important data in advance, and install plugins from trusted sources only.
 
