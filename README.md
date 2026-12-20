@@ -1,6 +1,11 @@
 # NyaPic v1.0.0
 
-NyaPic 是一个本地优先的 Android 图片/视频管理与网络浏览应用。本地媒体索引、缩略图与去重由 Rust 实现，界面使用 Kotlin + Jetpack Compose；网络搜索、图集解析和视频解析由可独立安装的 JavaScript 插件驱动（Rhino 引擎）。
+NyaPic 是一个本地优先的 Android 图片/视频管理与网络浏览应用。本地媒体索引与缩略图由 Rust 实现，界面使用 Kotlin + Jetpack Compose；网络搜索、图集解析和视频解析由可独立安装的 JavaScript 插件驱动（Rhino 引擎）。
+
+> [!WARNING]
+> 当前版本仍处于早期测试阶段，**建议暂时不要将 NyaPic 作为主力相册/媒体管理应用**。功能可能存在未发现的 bug，且插件运行沙箱尚未完善。请提前备份重要数据，并仅安装可信来源的插件。
+
+[English README](README.en.md)
 
 ## 特色功能
 
